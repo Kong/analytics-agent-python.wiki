@@ -1,4 +1,4 @@
 **Configurations**
-- [WSGI](wsgi-configurations)
-- [Django](django-configurations)
-- [Pylon](pylon-configurations)
+- [WSGI](WSGI-Configurations)
+- [Django](Django-Configurations)
+- [Pylon](Pylon-Configurations)

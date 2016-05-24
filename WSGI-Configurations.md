@@ -1,3 +1,5 @@
+These configurations will work for any WSGI application such as, Flask and Pyramid.
+
 | Property | Value | Default |
 |----------|-------|---------|
 | serviceToken | Galileo service token. | required |
